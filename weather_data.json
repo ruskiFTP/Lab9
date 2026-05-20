@@ -1,0 +1,14 @@
+[
+    {
+        "timestamp": "2026-05-09 19:02:26",
+        "city": "manila",
+        "temperature": "35 °C",
+        "condition": "Overcast.",
+        "wind": "N/A",
+        "humidity": "N/A",
+        "pressure": "N/A",
+        "visibility": "N/A",
+        "dew_point": "N/A",
+        "feels_like": "N/A"
+    }
+]
